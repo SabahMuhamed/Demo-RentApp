@@ -1,0 +1,5 @@
+import BillDetailsScreen from "@/screens/tenant/BillDetailsScreen";
+
+export default function Page() {
+  return <BillDetailsScreen />;
+}
